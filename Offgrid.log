@@ -1,0 +1,276 @@
+INFO:__main__:Logger started
+INFO:__main__:Logger started
+INFO:__main__:Logger started
+ERROR:__main__:error gebeurd
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+INFO:__main__:Can bus collector thread stopped
+INFO:__main__:Can bus collector thread stopped
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+ERROR:__main__:error in number of received CAN bytes
+ERROR:__main__:error in CAN read data
+INFO:__main__:Can bus collector thread stopped
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+ERROR:__main__:error in number of received CAN bytes
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+ERROR:__main__:error in CAN read data
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+ERROR:__main__:error in CAN read data
+INFO:__main__:MQTT push thread stopped
+INFO:__main__:Can bus collector thread stopped
+2025-08-31 16:12:26 INFO     MQTT push thread stopped
+2025-08-31 16:12:27 INFO     Can bus collector thread stopped
